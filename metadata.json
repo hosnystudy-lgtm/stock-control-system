@@ -1,0 +1,5 @@
+{
+  "name": "Makhzani POS",
+  "description": "A modern, comprehensive inventory management application that functions like a Point of Sale (POS) system. It allows for product management, sales transactions, and inventory tracking with a clean, intuitive interface.",
+  "requestFramePermissions": []
+}
